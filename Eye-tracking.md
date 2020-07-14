@@ -7,6 +7,7 @@ This collection contains corpora in the following languages:
 - [Dutch](#dutch)
 - [English](#english)
 - [French](#french)
+- [German](#german)
 - [Hindi](#hindi)
 - [Persian](#persian)
 - [Russian](#russian)
@@ -160,6 +161,18 @@ Data: can be provided by Alan Kennedy upon request.
 Reference: Kennedy et al. (2003)  
 
 Also includes an [English](https://github.com/norahollenstein/cognitiveNLP-dataCollection/blob/master/eye-tracking/english/README.md#dundee) part.
+
+## German
+
+### Postdam Sentence Corpus
+
+Stimulus: 144 sentences  
+Subjects: 33  
+Provided features: predictability estimates   
+Data:  
+Reference: [Kliegl et al. (2004)](https://www.tandfonline.com/doi/pdf/10.1080/09541440340000213?casa_token=oUSv0E0eHQwAAAAA:FrfgdDkvX4oLOoKsTJzt5rp9Ie-uzZozwG6b5sD1j8pUqtwmCfYCoSZTWxOZFBLWgX9b7BEOF4uMEA)
+
+
 
 ## Hindi
 
