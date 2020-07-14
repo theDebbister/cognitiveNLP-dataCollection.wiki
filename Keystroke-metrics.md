@@ -2,8 +2,8 @@
 
 Keystroke data are behavioral biometrics and have been extensively used in psycholinguistic and writing research to gain insights into cognitive processing. Keystroke dynamics represent the user's typing patterns.
 
-This collection contains corpora in the following languages:
-[English]
+This collection contains corpora in the following languages:  
+[English](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Keystroke-metrics#english)
 
 ## English
 ### Stewart Keystroke and Stylometry Dataset
