@@ -2,6 +2,8 @@
 
 An eye tracker measures eye positions and eye movement. Gaze patterns are an indirect measurement of cognitive processes occurring during reading. There are many available eye-tracking corpora in multiple languages that can be used for NLP purposes.
 
+<!-- toc -->
+
 ## Chinese
 
 
