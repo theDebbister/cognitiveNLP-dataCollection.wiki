@@ -2,7 +2,7 @@
 
 An eye tracker measures eye positions and eye movement. Gaze patterns are an indirect measurement of cognitive processes occurring during reading. There are many available eye-tracking corpora in multiple languages that can be used for NLP purposes.
 
-This collection contains corpora in the following languages:
+This collection contains corpora in the following languages:  
 [Chinese](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#chinese)  
 [Dutch](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#dutch)  
 [English](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#english)  
@@ -141,3 +141,46 @@ Data: can be provided by Alan Kennedy upon request.
 Reference: Kennedy et al. (2003)
 
 Also includes a [French](https://github.com/norahollenstein/cognitiveNLP-dataCollection/tree/master/eye-tracking/french#dundee) part.
+
+## French
+
+### Dundee Corpus
+
+Stimulus: newspaper articles  
+Subjects: 10  
+Data: can be provided by Alan Kennedy upon request.  
+Reference: Kennedy et al. (2003)  
+
+Also includes an [English](https://github.com/norahollenstein/cognitiveNLP-dataCollection/blob/master/eye-tracking/english/README.md#dundee) part.
+
+## Persian
+
+### Dependency Resolution Dataset
+
+Stimulus: 136 sentences  
+Subjects: 40  
+Provided features: FFD, FFP, SFD, FPRT, RBRT, TFT, RPD, CRPD, RRT, RRTP, RRTR, RBRC, TRC, LPRT
+Data: http://www.ling.uni-potsdam.de/~vasishth/code/SafaviEtAl2016DataCode.zip
+Reference: [Safavi et al. (2016)](https://www.nature.com/articles/sdata2018291)
+
+Also contains [self-paced reading times](https://github.com/norahollenstein/cognitiveNLP-dataCollection/blob/master/self-paced-reading/persian/README.md#dependency-resolution-dataset).
+
+## Russian
+
+### Russian Sentence Corpus 
+
+Stimulus: 144 features  
+Subjects: 750  
+Data: https://osf.io/x5q2r/  
+Reference: [Laurinavichyute et al. (2018)](https://dspace.spbu.ru/bitstream/11701/8565/1/2017_CogSci_LauraAlex_als_RSC.pdf)
+
+## Spanish
+
+### Nicenboim et al. (2015)
+
+Stimulus: 264 sentences including various syntactic phenomena  
+Subjects: 76  
+Data: https://github.com/bnicenboim/papers/tree/master/NicenboimEtAl2015.%20Working%20memory%20differences%20in%20long-distance%20dependency%20resolution  
+Reference: [Nicenboim et al. (2015)](https://doi.org/10.3389/fpsyg.2015.00312)
+
+This study also contains a [self-paced reading experiment](https://github.com/norahollenstein/cognitiveNLP-dataCollection/blob/master/self-paced-reading/spanish/README.md#nicenboim-et-al-2016).
