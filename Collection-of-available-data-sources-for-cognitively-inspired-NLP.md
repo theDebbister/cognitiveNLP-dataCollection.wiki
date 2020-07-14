@@ -1,4 +1,4 @@
-# Collection of openly available data sources for cognitively-inspired NLP
+# Collection of openly available data sources for cognitively-inspired and multi-modal NLP
 
 This growing collection of cognitive data sources of human language processing tries to provide a list of datasets useful for NLP researchers interested in cognitively-inspired NLP. It includes data of cognitive processing during language understanding (i.e. reading text or listening to auditory stimuli). Data sets for language production/speech synthesis are not (yet) included in this repo.
 
