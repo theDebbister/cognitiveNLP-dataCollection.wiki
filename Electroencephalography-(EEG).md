@@ -5,11 +5,6 @@ EEG is the physiological method of choice to record the electrical activity gene
 This list contains data source in the following languages:
 
 - [English](#english)
-  * [Alice in Wonderland Corpus](#alice-in-wonderland-corpus)
-  * [Zurich Cognitive Language Processing Corpus (ZuCo)](#zurich-cognitive-language-processing-corpus--zuco-)
-  * [Natural Speech Corpus](#natural-speech-corpus)
-  * [N400 Corpus](#n400-corpus)
-  * [UCL Corpus](#ucl-corpus)
 
 ---
 
