@@ -1,5 +1,16 @@
 # SPR datasets for NLP
 
+Self-paced reading is a task where where participants read a passage word-by-word or phrase-by-phrase, pressing a button to get the next word or phrase displayed. The time taken to press the button gives an indication of the processing difficulty at each stage.
+
+This list contains SPR datasets in the following languages:  
+- [English](#english)
+  * [Thematic Fit Sentences](#thematic-fit-sentences)
+  * [Natural Stories Corpus](#natural-stories-corpus)
+  * [UCL Corpus](#ucl-corpus)
+
+
+---
+
 ## English
 
 ### Thematic Fit Sentences
