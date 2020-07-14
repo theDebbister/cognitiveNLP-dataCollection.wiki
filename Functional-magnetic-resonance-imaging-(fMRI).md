@@ -17,7 +17,6 @@ This list contains datasets in the following languages:
     + [Harry Potter](#harry-potter)
     + [Nouns](#nouns)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 ## Chinese 
