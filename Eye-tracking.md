@@ -26,6 +26,8 @@ This collection contains corpora in the following languages:
   * [Dundee Corpus](#dundee-corpus)
 - [French](#french)
   * [Dundee Corpus](#dundee-corpus-1)
+- [Hind](#hindi)
+  * [Postdam-Allahabad Hindi Eyetracking Corpus](#Postdam-Allahabad-Hindi-Eyetracking-Corpus)
 - [Persian](#persian)
   * [Dependency Resolution Dataset](#dependency-resolution-dataset)
 - [Russian](#russian)
@@ -181,6 +183,16 @@ Data: can be provided by Alan Kennedy upon request.
 Reference: Kennedy et al. (2003)  
 
 Also includes an [English](https://github.com/norahollenstein/cognitiveNLP-dataCollection/blob/master/eye-tracking/english/README.md#dundee) part.
+
+## Hindi
+
+## Postdam-Allahabad Hindi Eyetracking Corpus
+
+Stimulus:  153 setnences from the Hindi-Urdu treebank
+Subjects: 30  
+Provided features: lexical features, first fixation duration, total fixation time, first-pass reading time, regression path duration, ...  
+Data: https://osf.io/dh54b/  
+Reference: [Husain et al. (2015)](https://bop.unibe.ch/JEMR/article/view/2400)
 
 ## Persian
 
