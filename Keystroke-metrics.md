@@ -4,7 +4,6 @@ Keystroke data are behavioral biometrics and have been extensively used in psych
 
 This collection contains corpora in the following languages:  
 - [English](#english)
-  * [Stewart Keystroke and Stylometry Dataset](#stewart-keystroke-and-stylometry-dataset)
 
 
 ## English
