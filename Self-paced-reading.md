@@ -4,10 +4,6 @@ Self-paced reading is a task where where participants read a passage word-by-wor
 
 This list contains SPR datasets in the following languages:  
 - [English](#english)
-  * [Thematic Fit Sentences](#thematic-fit-sentences)
-  * [Natural Stories Corpus](#natural-stories-corpus)
-  * [UCL Corpus](#ucl-corpus)
-
 
 ---
 
