@@ -6,6 +6,10 @@ This collection contains corpora in the following languages:
 [Chinese](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#chinese)  
 [Dutch](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#dutch)  
 [English](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#english)  
+[French](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#french)  
+[Persian](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#persian)  
+[Russian](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#russian)  
+[Spanish](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#spanish)  
 
 
 ## Chinese
