@@ -4,18 +4,8 @@ Functional magnetic resonance imaging, or fMRI, is a technique for measuring bra
 
 This list contains datasets in the following languages:  
   * [Chinese](#chinese)
-    + [Stories](#stories)
   * [Dutch](#dutch)
-    + [Narrative Brain Dataset](#narrative-brain-dataset)
   * [English](#english)
-    + [Natural Stories Corpus](#natural-stories-corpus)
-    + [Mixed Encoding](#mixed-encoding)
-    + [Stories](#stories-1)
-    + [Semantic Maps](#semantic-maps)
-    + [Alice](#alice)
-    + [Pseudo(words)](#pseudo-words-)
-    + [Harry Potter](#harry-potter)
-    + [Nouns](#nouns)
 
 ---
 
