@@ -200,8 +200,8 @@ Also contains [self-paced reading times](https://github.com/norahollenstein/cogn
 
 ### Russian Sentence Corpus 
 
-Stimulus: 144 features  
-Subjects: 750  
+Stimulus: 144 sentences  
+Subjects: 96   
 Data: https://osf.io/x5q2r/  
 Reference: [Laurinavichyute et al. (2018)](https://dspace.spbu.ru/bitstream/11701/8565/1/2017_CogSci_LauraAlex_als_RSC.pdf)
 
