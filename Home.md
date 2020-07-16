@@ -10,7 +10,8 @@ This list contains datasets of the following recording modalities:
 [Electroencephalography (EEG)](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Electroencephalography-(EEG))  
 [Eye-Tracking](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking)  
 [Functional magnetic resonance imaging (fMRI)](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Functional-magnetic-resonance-imaging-(fMRI))  
-[Keystroke metrics](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Keystroke-metrics)  
+[Keystroke metrics](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Keystroke-metrics) 
+[Magnetoencephalography (MEG)](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Magnetoencephalography-(MEG))   
 [Self-paced reading](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Self-paced-reading)
 
 
