@@ -169,7 +169,7 @@ Also includes an [English](https://github.com/norahollenstein/cognitiveNLP-dataC
 Stimulus: 144 sentences  
 Subjects: 33  
 Provided features: predictability estimates   
-Data:  
+Data:  http://read.psych.uni-potsdam.de/  
 Reference: [Kliegl et al. (2004)](https://www.tandfonline.com/doi/pdf/10.1080/09541440340000213?casa_token=oUSv0E0eHQwAAAAA:FrfgdDkvX4oLOoKsTJzt5rp9Ie-uzZozwG6b5sD1j8pUqtwmCfYCoSZTWxOZFBLWgX9b7BEOF4uMEA)
 
 
