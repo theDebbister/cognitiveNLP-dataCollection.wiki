@@ -34,6 +34,13 @@ Reference: [Frank et al. (2013)](https://link.springer.com/article/10.3758/s1342
 
 Also contains [eye-tracking data](https://github.com/norahollenstein/cognitiveNLP-dataCollection/blob/master/eye-tracking/english/README.md#ucl-corpus).
 
+### Scalar Inferences
+
+Stimulus: 48 target sentences and 144 filler sentences  
+Subjects: 28 native speakers  
+Data: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0063943#s5   
+Reference: [Politzer-Ahles & Fiorentino (2013)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0063943)
+
 ## Dutch
 
 ### Sentences of Double‐Embedded Relative Clauses
