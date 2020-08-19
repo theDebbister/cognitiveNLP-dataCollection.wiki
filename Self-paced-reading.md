@@ -4,6 +4,7 @@ Self-paced reading is a task where where participants read a passage word-by-wor
 
 This list contains SPR datasets in the following languages:  
 - [English](#english)
+- [Dutch](#dutch)
 
 ---
 
@@ -32,3 +33,14 @@ Data: https://link.springer.com/article/10.3758/s13428-012-0313-y#SupplementaryM
 Reference: [Frank et al. (2013)](https://link.springer.com/article/10.3758/s13428-012-0313-y)
 
 Also contains [eye-tracking data](https://github.com/norahollenstein/cognitiveNLP-dataCollection/blob/master/eye-tracking/english/README.md#ucl-corpus).
+
+## Dutch
+
+### Sentences of Double‐Embedded Relative Clauses
+
+Stimulus: 16 target sentences and 56 filler sentences  
+Subjects: 24  
+Data: https://github.com/vasishth/StanJAGSexamples/tree/master/FrankEtAlCogSci2015  
+Reference: [Frank et al. (2015)](https://onlinelibrary.wiley.com/doi/full/10.1111/cogs.12247) - Experiment 1
+
+This dataset also contains reading times of German and Dutch native speakers reading English sentences.
