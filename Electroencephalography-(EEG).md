@@ -17,7 +17,7 @@ Subjects: 52
 Data: https://deepblue.lib.umich.edu/data/concern/data_sets/bg257f92t?locale=en    
 Reference: [Brennan & Hale (2019)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207741)
 
-[fMRI data](https://github.com/norahollenstein/cognitiveNLP-dataCollection/tree/master/fmri/english#alice) has also been recorded on the same stimulus.
+[fMRI data](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Functional-magnetic-resonance-imaging-(fMRI)#alice) has also been recorded on the same stimulus.
 
 ### Zurich Cognitive Language Processing Corpus (ZuCo)
 
