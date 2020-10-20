@@ -76,7 +76,7 @@ Reference: [Hollenstein et al. (2018)](https://www.nature.com/articles/sdata2018
 Stimulus: 700 sentences from Wikipedia, normal reading and annotation  
 Subjects: 18
 Provided features:  number of fixations, first fixation duration, single fixation duration, go-past time, total reading time, gaze duration, pupil size  
-Data: https://osf.io/2urht/. 
+Data: https://osf.io/2urht/.  
 Reference: [Hollenstein et al. (2020)](https://www.aclweb.org/anthology/2020.lrec-1.18/)
 
 ### GECO Corpus
