@@ -54,6 +54,13 @@ Reference: [Mak & Willems (2019)](https://www.tandfonline.com/doi/full/10.1080/2
 
 ## English
 
+### MQA-RC
+
+Stimulus:  32 documents (around 200-250 words each) containing movie plot synopses from the [MovieQA dataset](http://movieqa.cs.toronto.edu/home/)  
+Subjects: 23 English native speakers  
+Data: https://perceptualui.org/publications/sood20_conll/  
+Reference: [Sood et al.](https://arxiv.org/pdf/2010.06396.pdf)
+
 ### Zurich Cognitive Language Processing Corpus (ZuCo) 1 + 2
 
 Simultaneous eye tracking and [EEG recordings](https://github.com/norahollenstein/cognitiveNLP-dataCollection/tree/master/eeg/english#zurich-cognitive-language-processing-corpus-zuco).  
