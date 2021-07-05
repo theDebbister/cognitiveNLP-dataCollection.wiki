@@ -58,7 +58,7 @@ Reference: [Mak & Willems (2019)](https://www.tandfonline.com/doi/full/10.1080/2
 
 Stimulus:  32 documents (around 200-250 words each) containing movie plot synopses from the [MovieQA dataset](http://movieqa.cs.toronto.edu/home/)  
 Subjects: 23 English native speakers  
-Data: https://perceptualui.org/publications/sood20_conll/  
+Data: https://perceptualui.org/research/datasets/MQA-RC/    
 Reference: [Sood et al. (2020)](https://arxiv.org/pdf/2010.06396.pdf)
 
 ### Zurich Cognitive Language Processing Corpus (ZuCo) 1 + 2
