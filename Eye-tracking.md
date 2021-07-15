@@ -171,6 +171,12 @@ Also includes an [English](https://github.com/norahollenstein/cognitiveNLP-dataC
 
 ## German
 
+### Postdam Textbook Corpus
+Stimulus: Scientific texts read by experts and non-experts  
+Subjects: 75  
+Data: https://osf.io/dn5hp/  
+Reference: [Jäger et al. (2021)](https://osf.io/dn5hp/)
+
 ### Postdam Sentence Corpus
 
 Stimulus: 144 sentences  
@@ -178,7 +184,6 @@ Subjects: 33
 Provided features: predictability estimates   
 Data:  http://read.psych.uni-potsdam.de/  
 Reference: [Kliegl et al. (2004)](https://www.tandfonline.com/doi/pdf/10.1080/09541440340000213?casa_token=oUSv0E0eHQwAAAAA:FrfgdDkvX4oLOoKsTJzt5rp9Ie-uzZozwG6b5sD1j8pUqtwmCfYCoSZTWxOZFBLWgX9b7BEOF4uMEA)
-
 
 
 ## Hindi
@@ -198,7 +203,7 @@ Reference: [Husain et al. (2015)](https://bop.unibe.ch/JEMR/article/view/2400)
 Stimulus: 136 sentences  
 Subjects: 40  
 Provided features: FFD, FFP, SFD, FPRT, RBRT, TFT, RPD, CRPD, RRT, RRTP, RRTR, RBRC, TRC, LPRT
-Data: http://www.ling.uni-potsdam.de/~vasishth/code/SafaviEtAl2016DataCode.zip
+Data: http://www.ling.uni-potsdam.de/~vasishth/code/SafaviEtAl2016DataCode.zip  
 Reference: [Safavi et al. (2016)](https://www.nature.com/articles/sdata2018291)
 
 Also contains [self-paced reading times](https://github.com/norahollenstein/cognitiveNLP-dataCollection/blob/master/self-paced-reading/persian/README.md#dependency-resolution-dataset).
