@@ -4,7 +4,7 @@ This growing collection of cognitive, neurolinguistic and behavioral data source
 
 Data sets for language production/speech synthesis are not (yet) included in this repo.
 
-If you have any questions or suggestions to expand this collection, just open a new issue or contact me directly: [noraho@ethz.ch](mailto:noraho@ethz.ch)
+If you have any questions or suggestions to expand this collection, just open a new issue or contact me directly: [noraho@ethz.ch](mailto:nora.hollenstein@hum.ku.dk)
 
 This list contains datasets of the following recording modalities:  
 [Electroencephalography (EEG)](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Electroencephalography-(EEG))  
