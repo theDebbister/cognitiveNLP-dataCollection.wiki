@@ -54,6 +54,13 @@ Reference: [Mak & Willems (2019)](https://www.tandfonline.com/doi/full/10.1080/2
 
 ## English
 
+### SAT Reading Dataset
+
+Stimulus: four SAT passages for reading comprehension from practice tests  
+Subjects: 95 undergraduate students  
+Data: https://github.com/ahnchive/SB-SAT  
+Reference: [Ahn et al. 2020](https://dl.acm.org/doi/pdf/10.1145/3379156.3391335)
+
 ### MQA-RC
 
 Stimulus:  32 documents (around 200-250 words each) containing movie plot synopses from the [MovieQA dataset](http://movieqa.cs.toronto.edu/home/)  
