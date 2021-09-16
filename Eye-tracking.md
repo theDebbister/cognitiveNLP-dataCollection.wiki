@@ -12,6 +12,7 @@ This collection contains corpora in the following languages:
 - [Persian](#persian)
 - [Russian](#russian)
 - [Spanish](#spanish)
+- [Swedish](#swedish)
 
 
 
@@ -234,3 +235,12 @@ Data: https://github.com/bnicenboim/papers/tree/master/NicenboimEtAl2015.%20Work
 Reference: [Nicenboim et al. (2015)](https://doi.org/10.3389/fpsyg.2015.00312)
 
 This study also contains a [self-paced reading experiment](https://github.com/norahollenstein/cognitiveNLP-dataCollection/blob/master/self-paced-reading/spanish/README.md#nicenboim-et-al-2016).
+
+## Swedish
+
+### HEN: Processing of gender-neutral pronouns
+
+Stimulus: 48 sentence pairs where the first sentence included a noun referring to a person (e.g., sister, hairdresser, person) and the second included a pronoun referring to the noun.  
+Subjects: 120 participants  
+Data: https://figshare.com/articles/dataset/Open_data_Are_new_gender-neutral_pronouns_difficult_to_process_in_reading_The_case_of_hen_in_Swedish/13143158/1  
+Reference: [Vergoossen et al. (2020)](https://internal-journal.frontiersin.org/articles/10.3389/fpsyg.2020.574356/full)
