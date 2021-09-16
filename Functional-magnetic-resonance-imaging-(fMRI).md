@@ -40,6 +40,15 @@ Reference: [Lopopolo et al. (2018)](https://pure.mpg.de/rest/items/item_3010245/
 
 ## English
 
+### Narratives
+
+Stimulus: Listening to stories spanning a variety of media, including commercially-produced radio and internet broadcasts,
+authors and actors reading written works, professional storytellers performing in front of live audiences, and
+subjects verbally recalling previous events.  
+Subjects: 345 adults  
+Data: https://datasets.datalad.org/?dir=/labs/hasson/narratives  
+Reference: [Nastase et al. (2020)](https://www.biorxiv.org/content/10.1101/2020.12.23.424091v2.abstract)
+
 ### Natural Stories Corpus
 
 Stimulus: 10 stories (English texts edited to contain many low-frequency syntactic constructions)  
