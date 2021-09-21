@@ -210,7 +210,7 @@ Reference: [Husain et al. (2015)](https://bop.unibe.ch/JEMR/article/view/2400)
 
 Stimulus: 136 sentences  
 Subjects: 40  
-Provided features: FFD, FFP, SFD, FPRT, RBRT, TFT, RPD, CRPD, RRT, RRTP, RRTR, RBRC, TRC, LPRT
+Provided features: FFD, FFP, SFD, FPRT, RBRT, TFT, RPD, CRPD, RRT, RRTP, RRTR, RBRC, TRC, LPRT  
 Data: http://www.ling.uni-potsdam.de/~vasishth/code/SafaviEtAl2016DataCode.zip  
 Reference: [Safavi et al. (2016)](https://www.nature.com/articles/sdata2018291)
 
