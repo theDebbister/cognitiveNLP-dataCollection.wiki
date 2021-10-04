@@ -55,6 +55,12 @@ Reference: [Mak & Willems (2019)](https://www.tandfonline.com/doi/full/10.1080/2
 
 ## English
 
+### VQA-MHUG
+Stimulus: 3990 question and image pairs (tailored towards visual question answering), tagged and balanced by reasoning type and difficulty.     
+Subjects: 49 participants  
+Data: https://perceptualui.org/publications/sood21_conll/     
+Reference: [Sood et al. (2021)](hhttps://arxiv.org/pdf/2109.13116.pdf 
+
 ### SAT Reading Dataset
 
 Stimulus: four SAT passages for reading comprehension from practice tests  
