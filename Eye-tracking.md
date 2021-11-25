@@ -20,6 +20,12 @@ This collection contains corpora in the following languages:
 
 ## Chinese
 
+### Beijing Sentence Corpus
+
+Stimulus: 150 sentences  
+Subjects: 60 participants  
+Data: https://osf.io/vr3k8/  
+Reference: [Pan et al. (2021)](https://link.springer.com/article/10.3758/s13428-021-01730-2)
 
 ### Chinese Word Length Effects
 
