@@ -47,3 +47,13 @@ Stimulus: Word-for-word reading of 205 sentences.
 Subjects: 24  
 Data: https://ars.els-cdn.com/content/image/1-s2.0-S0093934X15001182-mmc1.zip  
 Reference: [Frank & Willems (2017)](https://www.tandfonline.com/doi/full/10.1080/23273798.2017.1323109)
+
+## German
+
+### Multimodal Duolingo Bio-Signal Dataset
+Stimulus: German language lessons using the web-based Duolingo  
+Subjects: 22 participants (either native English speakers or fluent in English)  
+Data: https://figshare.com/s/688e387fbfdc000f4e90  
+Reference: [Notaro et al. (2018)](https://www.sciencedirect.com/science/article/pii/S2352340918314379)
+
+This dataset also contains [eye-tracking]() and [mouse movements]() metrics.
