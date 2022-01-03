@@ -57,4 +57,4 @@ Subjects: 22 participants (either native English speakers or fluent in English)
 Data: https://figshare.com/s/688e387fbfdc000f4e90  
 Reference: [Notaro et al. (2018)](https://www.sciencedirect.com/science/article/pii/S2352340918314379)
 
-This dataset also contains [eye-tracking]() and [mouse movements]() metrics.
+This dataset also contains [eye-tracking](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#multimodal-duolingo-bio-signal-dataset) and [mouse movements](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Keystroke-metrics-&-cursor-movements#multimodal-duolingo-bio-signal-dataset) metrics.
