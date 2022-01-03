@@ -197,6 +197,14 @@ Subjects: 75
 Data: https://osf.io/dn5hp/  
 Reference: [Jäger et al. (2021)](https://osf.io/dn5hp/)
 
+### Multimodal Duolingo Bio-Signal Dataset
+Stimulus: German language lessons using the web-based Duolingo  
+Subjects: 22 participants (either native English speakers or fluent in English)  
+Data: https://figshare.com/s/688e387fbfdc000f4e90  
+Reference: [Notaro et al. (2018)](https://www.sciencedirect.com/science/article/pii/S2352340918314379)
+
+This dataset also contains [EEG](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Electroencephalography-(EEG)#multimodal-duolingo-bio-signal-dataset) and [mouse movements]() metrics.
+
 ### Postdam Sentence Corpus
 
 Stimulus: 144 sentences  
