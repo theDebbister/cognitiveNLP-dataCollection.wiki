@@ -5,6 +5,7 @@ EEG is the physiological method of choice to record the electrical activity gene
 This list contains data source in the following languages:
 
 - [English](#english)
+- [German](#german)
 
 ---
 
