@@ -27,6 +27,13 @@ Subjects: 60 participants
 Data: https://osf.io/vr3k8/  
 Reference: [Pan et al. (2021)](https://link.springer.com/article/10.3758/s13428-021-01730-2)
 
+### Gaze Behavior in Text Summarization Dataset
+
+Stimulus: 100 articles from public news websites  
+Subjects: 50 participants  
+Data: https://github.com/MMLabTHUSZ/ADEGBTS  
+Reference: [Yi et al. (2020](https://dl.acm.org/doi/abs/10.1145/3339825.3394928?casa_token=0ao30qNisF8AAAAA:11VZvulU7ps4LA15btxyr_2LdSdeaylVENOb474aP-Wh2MfhoRytvEejqONbQcxyhqbimEEnI-lfGw)
+
 ### Chinese Word Length Effects
 
 Stimulus: 90 sentences  
