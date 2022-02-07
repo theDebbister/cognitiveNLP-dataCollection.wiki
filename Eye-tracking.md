@@ -271,3 +271,12 @@ Stimulus: 48 sentence pairs where the first sentence included a noun referring t
 Subjects: 120 participants  
 Data: https://figshare.com/articles/dataset/Open_data_Are_new_gender-neutral_pronouns_difficult_to_process_in_reading_The_case_of_hen_in_Swedish/13143158/1  
 Reference: [Vergoossen et al. (2020)](https://internal-journal.frontiersin.org/articles/10.3389/fpsyg.2020.574356/full)
+
+## Multilingual
+
+### MECO L1
+
+Stimulus: 12 short texts about general domain topics, native speakers reading in their own language  
+Subjects: 580 readers of 13 languages (Dutch, English, Estonian, Finnish, German, Greek, Hebrew, Italian, Korean, Norwegian, Russian, Spanish, and Turkish)  
+Data: https://osf.io/3527a/  
+Reference: [Siegelman et al. (2022)](https://link.springer.com/article/10.3758%2Fs13428-021-01772-6)
