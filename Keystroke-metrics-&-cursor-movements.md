@@ -5,6 +5,7 @@ Keystroke data are behavioral biometrics and have been extensively used in psych
 This collection contains datasets in the following languages:  
 - [English](#english)
 - [German](#german)
+- [Romanian](#romanian)
 
 
 ## English
@@ -39,3 +40,14 @@ Data: https://figshare.com/s/688e387fbfdc000f4e90
 Reference: [Notaro et al. (2018)](https://www.sciencedirect.com/science/article/pii/S2352340918314379)
 
 This dataset also contains [eye-tracking](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#multimodal-duolingo-bio-signal-dataset) and [EEG](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Electroencephalography-(EEG)#multimodal-duolingo-bio-signal-dataset) recordings.
+
+## Romanian
+
+### Politehnica University Timisoara Keystroke Dataset
+
+Stimulus: free text  
+Subjects: 80 participants    
+Data: https://sites.google.com/view/cataliniapa/timisoara-kd-data-set  
+Reference: [Iapa & Cretu (2021)](https://www.preprints.org/manuscript/202105.0255/v1)
+
+
