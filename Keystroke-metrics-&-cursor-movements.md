@@ -8,6 +8,14 @@ This collection contains datasets in the following languages:
 
 
 ## English
+
+### University of Buffalo Keystroke Dynamics
+
+Stimulus: keystrokes and mouse coordination based on transcription as well as free text typing  
+Subjects: 157  
+Data: https://www.buffalo.edu/cubs/research/datasets.html#title_429116244  
+Reference: [Sun et al. 2016](https://ieeexplore.ieee.org/abstract/document/7823894?casa_token=JaLSDeogMF0AAAAA:Y7nr7utVPJ0KVHyI6jNWUE2oBudCpcAh_vfJhmwCM2y6BjDEVNA6FQ4opC2DzUGuKXd1Ao9ecdQJ)
+
 ### Stewart Keystroke and Stylometry Dataset
 
 Stimulus: Contains free-text input of 966 words per subject (on average)  
