@@ -16,6 +16,13 @@ Subjects: 157
 Data: https://www.buffalo.edu/cubs/research/datasets.html#title_429116244  
 Reference: [Sun et al. 2016](https://ieeexplore.ieee.org/abstract/document/7823894?casa_token=JaLSDeogMF0AAAAA:Y7nr7utVPJ0KVHyI6jNWUE2oBudCpcAh_vfJhmwCM2y6BjDEVNA6FQ4opC2DzUGuKXd1Ao9ecdQJ)
 
+### Clarkson University Keystroke Dataset
+
+Stimulus: password input, free text questions and transcription  
+Subjects: 39  
+Data: https://citer.clarkson.edu/research-resources/biometric-dataset-collections-2/clarkson-university-keystroke-dataset/  
+Reference: [Vural et al. 2014](https://www.clarkson.edu/sites/default/files/2017-11/Shared%20Research%20Dataset.pdf)
+
 ### Stewart Keystroke and Stylometry Dataset
 
 Stimulus: Contains free-text input of 966 words per subject (on average)  
