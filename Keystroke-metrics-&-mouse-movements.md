@@ -1,6 +1,6 @@
 # Keystroke metrics & mouse movement datasets for NLP
 
-Keystroke data are behavioral biometrics and have been extensively used in psycholinguistic and writing research to gain insights into cognitive processing. Keystroke dynamics represent the user's typing patterns.
+Keystroke data, clicks and cursor movements are behavioral biometrics and have been extensively used in psycholinguistic and writing research to gain insights into cognitive processing. Keystroke and cursor dynamics represent the user's typing patterns and correlate with eye movements.
 
 This collection contains datasets in the following languages:  
 - [English](#english)
@@ -17,7 +17,14 @@ A human-AI collaborative dataset that captures interactions writers and GPT-3 la
 Stimulus: keystrokes from writing creative and argumentative texts based on prompts from GPT-3 language models.  
 Subjects: 63  
 Data: https://coauthor.stanford.edu/  
-Reference: [Lee et al. 2012](https://arxiv.org/pdf/2201.06796.pdf)
+Reference: [Lee et al. 2022](https://arxiv.org/pdf/2201.06796.pdf)
+
+### Scrolling Interactions to Predict Readability
+
+Stimulus: advanced and elementary texts from the OneStopEnglish corpus    
+Subjects: 598 participants (native speakers and English L2 speakers)  
+Data: https://github.com/siangooding/readability_scroll  
+Reference: [Gooding et al. 2021](https://arxiv.org/pdf/2105.06354.pdf)
 
 ### University of Buffalo Keystroke Dynamics
 
