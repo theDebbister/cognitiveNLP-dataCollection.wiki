@@ -8,12 +8,15 @@ Data sets for language production/speech synthesis are not (yet) included in thi
 
 If you have any questions or suggestions to expand this collection, just open a new issue or contact me directly: [nora.hollenstein@hum.ku.dk](mailto:nora.hollenstein@hum.ku.dk)
 
+
 This list contains datasets of the following recording modalities:  
 [Electroencephalography (EEG)](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Electroencephalography-(EEG))  
 [Eye-Tracking](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking)  
 [Functional magnetic resonance imaging (fMRI)](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Functional-magnetic-resonance-imaging-(fMRI))  
 [Keystroke metrics](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Keystroke-metrics)  
-[Magnetoencephalography (MEG)](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Magnetoencephalography-(MEG))   
+[Magnetoencephalography (MEG)](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Magnetoencephalography-(MEG))  
+[Mouse movements](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Mouse-movements)  
 [Self-paced reading](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Self-paced-reading)
+
 
 
