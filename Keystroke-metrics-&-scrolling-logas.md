@@ -1,4 +1,4 @@
-# Keystroke metrics & mouse movement datasets for NLP
+# Keystroke metrics & scrolling datasets for NLP
 
 Keystroke data, clicks and cursor movements are behavioral biometrics and have been extensively used in psycholinguistic and writing research to gain insights into cognitive processing. Keystroke and cursor dynamics represent the user's typing patterns and correlate with eye movements.
 
