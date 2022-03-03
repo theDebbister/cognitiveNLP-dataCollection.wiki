@@ -10,6 +10,7 @@ This collection contains corpora in the following languages:
 - [German](#german)
 - [Hindi](#hindi)
 - [Persian](#persian)
+- [Portuguese](#portuguese)
 - [Russian](#russian)
 - [Spanish](#spanish)
 - [Swedish](#swedish)
@@ -242,6 +243,15 @@ Data: http://www.ling.uni-potsdam.de/~vasishth/code/SafaviEtAl2016DataCode.zip
 Reference: [Safavi et al. (2016)](https://www.frontiersin.org/articles/10.3389/fpsyg.2016.00403/full)
 
 Also contains [self-paced reading times](https://github.com/norahollenstein/cognitiveNLP-dataCollection/blob/master/self-paced-reading/persian/README.md#dependency-resolution-dataset).
+
+## Portuguese (Brazilian)
+
+### RastrOS
+
+Stimulus: 55 short paragraphs of various genres  
+Subjects: 40  
+Data: https://osf.io/9jxg3/  
+Reference: [Leal et al. (forthcoming)](http://www.nilc.icmc.usp.br/nilc/index.php/rastros)
 
 ## Russian
 
