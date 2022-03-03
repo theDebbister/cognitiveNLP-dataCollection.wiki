@@ -248,8 +248,8 @@ Also contains [self-paced reading times](https://github.com/norahollenstein/cogn
 
 ### RastrOS
 
-Stimulus: 55 short paragraphs of various genres  
-Subjects: 40  
+Stimulus: 50 short paragraphs of various genres  
+Subjects: 37  
 Data: https://osf.io/9jxg3/  
 Reference: [Leal et al. (forthcoming)](http://www.nilc.icmc.usp.br/nilc/index.php/rastros)
 
