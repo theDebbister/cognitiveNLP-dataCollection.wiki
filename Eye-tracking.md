@@ -10,7 +10,7 @@ This collection contains corpora in the following languages:
 - [German](#german)
 - [Hindi](#hindi)
 - [Persian](#persian)
-- [Portuguese](#portuguese)
+- [Portuguese (Brazilian)](#portuguese)
 - [Russian](#russian)
 - [Spanish](#spanish)
 - [Swedish](#swedish)
