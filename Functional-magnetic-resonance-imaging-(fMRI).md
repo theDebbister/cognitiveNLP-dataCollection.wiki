@@ -6,6 +6,7 @@ This list contains datasets in the following languages:
   * [Chinese](#chinese)
   * [Dutch](#dutch)
   * [English](#english)
+  * [Multilingual](#multilingual)
 
 ---
 
@@ -110,6 +111,16 @@ Stimulus: words/images of 60 nouns
 Subjects: 9  
 Data: http://www.cs.cmu.edu/afs/cs/project/theo-73/www/science2008/data.html  
 Reference: [Mitchell et al. (2008)](https://science.sciencemag.org/content/sci/320/5880/1191.full.pdf)
+
+## Multilingual
+
+### Le Petit Prince Dataset
+
+Stimulus: Le Petit Prince audiobook  
+Subjects: 49 English participants, 35 Chinese participants, 28 French participants   
+Data: https://openneuro.org/datasets/ds003643/versions/1.0.4  
+Reference: [Li et al. (2021)](https://www.biorxiv.org/content/10.1101/2021.10.02.462875v1.abstract)
+
 
 
 
