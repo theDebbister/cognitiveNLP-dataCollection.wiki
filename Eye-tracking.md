@@ -4,6 +4,7 @@ An eye tracker measures eye positions and eye movement. Gaze patterns are an ind
 
 This collection contains corpora in the following languages:  
 - [Chinese](#chinese)
+- [Danish](#danish)
 - [Dutch](#dutch)
 - [English](#english)
 - [French](#french)
@@ -50,6 +51,16 @@ Subjects: 29
 Provided features: fixations and saccades    
 Data: http://www.thuir.cn/group/~YQLiu/    
 Reference: [Li et al. (2018)](http://www.thuir.cn/group/~YQLiu/publications/CIKM18Li.pdf)
+
+## Danish
+
+### CopCo
+Stimulus: 20 speech manuscripts  
+Subjects: 22 native speakers  
+Provided features: first fixation duration, mean fixation duration, first pass duration, go-past time, total reading time, landing position, number of fixations, mean saccade duration, peak saccade velocity   
+Data: https://osf.io/ud8s5/  
+Reference: [Hollenstein et al. (2022)](https://arxiv.org/abs/2204.13311)
+
 
 ## Dutch
 
