@@ -80,6 +80,13 @@ Reference: [Mak & Willems (2019)](https://www.tandfonline.com/doi/full/10.1080/2
 
 ## English
 
+### CELER
+
+Stimulus: Sentences from the Wall Street Journal  
+Subjects: 69 native English speakers and 296 English learners  
+Data: https://github.com/berzak/celer (access restricted due to licensing of the reading materials)  
+Reference: [Berzak et al. (2022)](https://direct.mit.edu/opmi/article/doi/10.1162/opmi_a_00054/110717/CELER-A-365-Participant-Corpus-of-Eye-Movements-in)
+
 ### VQA-MHUG
 Stimulus: 3990 question and image pairs (tailored towards visual question answering), tagged and balanced by reasoning type and difficulty.     
 Subjects: 49 participants  
