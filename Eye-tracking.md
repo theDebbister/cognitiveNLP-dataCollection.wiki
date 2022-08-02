@@ -24,7 +24,7 @@ This collection contains corpora in the following languages:
 
 ### GECO-CN
 
-Stimulus: Novel "The Mysterious Affair at Styles" ("斯泰尔斯庄园奇案" in Chinese) written by Agatha Christie; contains L1 Chinese reading and L2 [English reading](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#geco-cn)  
+Stimulus: Novel "The Mysterious Affair at Styles" ("斯泰尔斯庄园奇案" in Chinese) written by Agatha Christie; contains L1 Chinese reading and L2 [English reading](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#geco-cn-1)  
 Subjects: 30 participants  
 Data: https://osf.io/pmvhd/?view_only=77def2827a514254957cc846e14826cf  
 Reference: [Sui et al. (2022)](https://link.springer.com/article/10.3758/s13428-022-01931-3)
@@ -90,7 +90,7 @@ Reference: [Mak & Willems (2019)](https://www.tandfonline.com/doi/full/10.1080/2
 
 ### GECO-CN
 
-Stimulus: Novel "The Mysterious Affair at Styles" ("斯泰尔斯庄园奇案" in Chinese) written by Agatha Christie; contains L1 Chinese reading and L2 English reading  
+Stimulus: Novel "The Mysterious Affair at Styles" ("斯泰尔斯庄园奇案" in Chinese) written by Agatha Christie; contains [L1 Chinese reading](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#geco-cn) and L2 English reading  
 Subjects: 30 participants  
 Data: https://osf.io/pmvhd/?view_only=77def2827a514254957cc846e14826cf  
 Reference: [Sui et al. (2022)](https://link.springer.com/article/10.3758/s13428-022-01931-3)
