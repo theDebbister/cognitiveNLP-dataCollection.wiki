@@ -22,6 +22,14 @@ This collection contains corpora in the following languages:
 
 ## Chinese
 
+### GECO-CN
+
+Stimulus: Novel "The Mysterious Affair at Styles" ("斯泰尔斯庄园奇案" in Chinese) written by Agatha Christie; contains L1 Chinese reading and L2 English reading 
+Subjects: 30 participants  
+Data: https://osf.io/pmvhd/?view_only=77def2827a514254957cc846e14826cf  
+Reference: [Sui et al. (2022)](https://link.springer.com/article/10.3758/s13428-022-01931-3)
+
+
 ### Beijing Sentence Corpus
 
 Stimulus: 150 sentences  
@@ -79,6 +87,13 @@ Data: https://osf.io/qgx26/
 Reference: [Mak & Willems (2019)](https://www.tandfonline.com/doi/full/10.1080/23273798.2018.1552007)
 
 ## English
+
+### GECO-CN
+
+Stimulus: Novel "The Mysterious Affair at Styles" ("斯泰尔斯庄园奇案" in Chinese) written by Agatha Christie; contains L1 Chinese reading and L2 English reading 
+Subjects: 30 participants  
+Data: https://osf.io/pmvhd/?view_only=77def2827a514254957cc846e14826cf  
+Reference: [Sui et al. (2022)](https://link.springer.com/article/10.3758/s13428-022-01931-3)
 
 ### CELER
 
