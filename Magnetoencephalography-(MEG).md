@@ -15,3 +15,13 @@ Data: https://data.donders.ru.nl/collections/di/dccn/DSC_3011020.09_236?0
 Reference: [Schoffelen et al. (2019)](https://www.nature.com/articles/s41597-019-0020-y#Sec23)
 
 This dataset also contains [fMRI recordings](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Functional-magnetic-resonance-imaging-(fMRI)#mother-of-unification-studies-mous-dataset).
+
+## English
+
+### MEG-MASC dataset
+
+Stimulus: two hours of naturalistic stories.  
+Subjects: 27 English native speakers.  
+Features: Data available in Brain Imaging Data Structure (BIDS) format  
+Data: https://osf.io/ag3kj/  
+Reference: [Gwilliams et al. (2022)](https://arxiv.org/pdf/2208.11488.pdf)
