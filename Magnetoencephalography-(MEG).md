@@ -2,6 +2,12 @@
 
 MEG provides estimates of synaptic activity at a high temporal precision.
 
+
+This list contains data sources in the following languages:
+
+- [Dutch](#dutch)
+- [English](#english)
+
 ---
 
 ## Dutch
