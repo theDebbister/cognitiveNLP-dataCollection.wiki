@@ -323,3 +323,10 @@ Stimulus: 12 short texts about general domain topics, native speakers reading in
 Subjects: 580 readers of 13 languages (Dutch, English, Estonian, Finnish, German, Greek, Hebrew, Italian, Korean, Norwegian, Russian, Spanish, and Turkish)  
 Data: https://osf.io/3527a/  
 Reference: [Siegelman et al. (2022)](https://link.springer.com/article/10.3758%2Fs13428-021-01772-6)
+
+### MECO L2
+
+Stimulus: 12 short texts about general domain topics, L2 speakers reading in English  
+Subjects: 543 readers of 12 languages (Dutch, English, Estonian, Finnish, German, Greek, Hebrew, Italian, Norwegian, Russian, Spanish, and Turkish)  
+Data: https://osf.io/q9h43/
+Reference: [Kuperman et al. (2022)](https://doi.org/10.1017/S0272263121000954)
