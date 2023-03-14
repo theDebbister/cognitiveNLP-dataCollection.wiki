@@ -64,7 +64,7 @@ Reference: [Li et al. (2018)](http://www.thuir.cn/group/~YQLiu/publications/CIKM
 
 ### CopCo
 Stimulus: 20 speech manuscripts  
-Subjects: 22 native speakers  
+Subjects: 22 native speakers, 19 native speakers with dyslexia, 10 Danish L2 speakers of various levels    
 Provided features: first fixation duration, mean fixation duration, first pass duration, go-past time, total reading time, landing position, number of fixations, mean saccade duration, peak saccade velocity   
 Data: https://osf.io/ud8s5/  
 Reference: [Hollenstein et al. (2022)](https://arxiv.org/abs/2204.13311)
