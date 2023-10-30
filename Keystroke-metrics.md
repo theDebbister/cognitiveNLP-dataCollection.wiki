@@ -14,7 +14,7 @@ This collection contains datasets in the following languages:
 A dataset of human users interacting with LMs to solve information-seeking tasks
 
 Stimulus: Answering multiple choice questions and solving crossword puzzles  
-Participants:  189 crowd workers for social dialogue and 342 crowd workers for question answering  
+Participants:  189 crowd workers for social dialogue, 304 for crossword solving, and 342 for question answering  
 Data: https://github.com/stanford-crfm/halie  
 Reference: [Lee et al. 2023](https://arxiv.org/pdf/2212.09746.pdf)
 
