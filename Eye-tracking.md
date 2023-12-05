@@ -74,7 +74,7 @@ Reference: [Hollenstein et al. (2022)](https://arxiv.org/abs/2204.13311)
 ## Dutch
 
 ### RaCCooNS (Radboud Coregistration Corpus of Narrative Sentences) 
-Also has an [EEG]() part.  
+Also has a [EEG](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Electroencephalography-(EEG)#raccoons-radboud-coregistration-corpus-of-narrative-sentences) data.  
 Stimulus: 200 Dutch sentences from the SONAR-500 Dutch corpus (book section)  
 Participants: 37  
 Provided features: raw eye-tracking data, the preprocessed eye-tracking data at the fixation, word, and trial levels  
