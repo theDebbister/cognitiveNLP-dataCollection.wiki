@@ -12,7 +12,7 @@ This list contains data sources in the following languages:
 ## Dutch
 
 ### RaCCooNS (Radboud Coregistration Corpus of Narrative Sentences)  
-Also has an [eye-tracking]() data.  
+Also has an [eye-tracking](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#raccoons-radboud-coregistration-corpus-of-narrative-sentences) data.  
 Stimulus: 200 Dutch sentences from the SONAR-500 Dutch corpus (book section)  
 Participants: 34  
 Provided features: raw EEG after merger with eye-tracking data, and the preprocessed EEG data both before and after ICA-based ocular artifact correction  
