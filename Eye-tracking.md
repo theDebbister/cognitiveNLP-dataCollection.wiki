@@ -26,7 +26,7 @@ This collection contains corpora in the following languages:
 ### GECO-CN
 
 Stimulus: Novel "The Mysterious Affair at Styles" ("斯泰尔斯庄园奇案" in Chinese) written by Agatha Christie; contains L1 Chinese reading and L2 [English reading](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#geco-cn-1)  
-Subjects: 30 participants  
+Participants: 30 participants  
 Data: https://osf.io/pmvhd/?view_only=77def2827a514254957cc846e14826cf  
 Reference: [Sui et al. (2022)](https://link.springer.com/article/10.3758/s13428-022-01931-3)
 
@@ -34,21 +34,21 @@ Reference: [Sui et al. (2022)](https://link.springer.com/article/10.3758/s13428-
 ### Beijing Sentence Corpus
 
 Stimulus: 150 sentences  
-Subjects: 60 participants  
+Participants: 60 participants  
 Data: https://osf.io/vr3k8/  
 Reference: [Pan et al. (2021)](https://link.springer.com/article/10.3758/s13428-021-01730-2)
 
 ### Gaze Behavior in Text Summarization Dataset
 
 Stimulus: 100 articles from public news websites  
-Subjects: 50 participants  
+Participants: 50 participants  
 Data: https://github.com/MMLabTHUSZ/ADEGBTS  
 Reference: [Yi et al. (2020)](https://dl.acm.org/doi/abs/10.1145/3339825.3394928?casa_token=0ao30qNisF8AAAAA:11VZvulU7ps4LA15btxyr_2LdSdeaylVENOb474aP-Wh2MfhoRytvEejqONbQcxyhqbimEEnI-lfGw)
 
 ### Chinese Word Length Effects
 
 Stimulus: 90 sentences  
-Subjects: 35  
+Participants: 35  
 Provided features: first fixation duration, single fixation duration, gaze duration, total fixation duration, skipping probability    
 Data: https://osf.io/e2ws6/  
 Reference: [Zang et al. (2018)](https://psycnet.apa.org/fulltext/2018-58848-001.pdf)  
@@ -56,7 +56,7 @@ Reference: [Zang et al. (2018)](https://psycnet.apa.org/fulltext/2018-58848-001.
 ### Reading Attention
 
 Stimulus: 15 questions and 60 answer documents  
-Subjects: 29  
+Participants: 29  
 Provided features: fixations and saccades    
 Data: http://www.thuir.cn/group/~YQLiu/    
 Reference: [Li et al. (2018)](http://www.thuir.cn/group/~YQLiu/publications/CIKM18Li.pdf)
@@ -65,7 +65,7 @@ Reference: [Li et al. (2018)](http://www.thuir.cn/group/~YQLiu/publications/CIKM
 
 ### CopCo
 Stimulus: 20 speech manuscripts  
-Subjects: 22 native speakers, 19 native speakers with dyslexia, 10 Danish L2 speakers of various levels    
+Participants: 22 native speakers, 19 native speakers with dyslexia, 10 Danish L2 speakers of various levels    
 Provided features: first fixation duration, mean fixation duration, first pass duration, go-past time, total reading time, landing position, number of fixations, mean saccade duration, peak saccade velocity   
 Data: https://osf.io/ud8s5/  
 Reference: [Hollenstein et al. (2022)](https://arxiv.org/abs/2204.13311)
@@ -73,17 +73,25 @@ Reference: [Hollenstein et al. (2022)](https://arxiv.org/abs/2204.13311)
 
 ## Dutch
 
+### RaCCooNS (Radboud Coregistration Corpus of Narrative Sentences) 
+Also has an [EEG]() part.  
+Stimulus: 200 Dutch sentences from the SONAR-500 Dutch corpus (book section)  
+Participants: 37  
+Provided features: raw eye-tracking data, the preprocessed eye-tracking data at the fixation, word, and trial levels  
+Data: https://data.ru.nl/collections/ru/cls/eeg_et_sentence_reading_dsc_556?0   
+Reference: [Frank & Aumeistere (2023)](https://link.springer.com/article/10.1007/s10579-023-09684-x)
+
 ### GECO Corpus
 Also has an [English](https://github.com/norahollenstein/cognitiveNLP-dataCollection/tree/master/eye-tracking/english#geco) part.  
 Stimulus: novel by Agatha Christie  
-Subjects: 19 bilingual, 14 monolingual readers  
+Participants: 19 bilingual, 14 monolingual readers  
 Provided features: first fixation duration, single fixation duration, go-past time, total reading time, gaze duration   
 Data: http://expsy.ugent.be/downloads/geco/  
 Reference: [Cop et al. (2017)](https://link.springer.com/article/10.3758/s13428-016-0734-0)
 
 ### Mental Simulation Corpus
 Stimulus: 3 existing Dutch short stories (2143, 2659, and 2988 words)  
-Subjects: 102  
+Participants: 102  
 Data: https://osf.io/qgx26/  
 Reference: [Mak & Willems (2019)](https://www.tandfonline.com/doi/full/10.1080/23273798.2018.1552007)
 
@@ -92,34 +100,34 @@ Reference: [Mak & Willems (2019)](https://www.tandfonline.com/doi/full/10.1080/2
 ### GECO-CN
 
 Stimulus: Novel "The Mysterious Affair at Styles" ("斯泰尔斯庄园奇案" in Chinese) written by Agatha Christie; contains [L1 Chinese reading](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#geco-cn) and L2 English reading  
-Subjects: 30 participants  
+Participants: 30 participants  
 Data: https://osf.io/pmvhd/?view_only=77def2827a514254957cc846e14826cf  
 Reference: [Sui et al. (2022)](https://link.springer.com/article/10.3758/s13428-022-01931-3)
 
 ### CELER
 
 Stimulus: Sentences from the Wall Street Journal  
-Subjects: 69 native English speakers and 296 English learners  
+Participants: 69 native English speakers and 296 English learners  
 Data: https://github.com/berzak/celer (access restricted due to licensing of the reading materials)  
 Reference: [Berzak et al. (2022)](https://direct.mit.edu/opmi/article/doi/10.1162/opmi_a_00054/110717/CELER-A-365-Participant-Corpus-of-Eye-Movements-in)
 
 ### VQA-MHUG
 Stimulus: 3990 question and image pairs (tailored towards visual question answering), tagged and balanced by reasoning type and difficulty.     
-Subjects: 49 participants  
+Participants: 49 participants  
 Data: https://perceptualui.org/publications/sood21_conll/     
 Reference: [Sood et al. (2021)](https://arxiv.org/pdf/2109.13116.pdf) 
 
 ### SAT Reading Dataset
 
 Stimulus: four SAT passages for reading comprehension from practice tests  
-Subjects: 95 undergraduate students  
+Participants: 95 undergraduate students  
 Data: https://github.com/ahnchive/SB-SAT  
 Reference: [Ahn et al. 2020](https://dl.acm.org/doi/pdf/10.1145/3379156.3391335)
 
 ### MQA-RC
 
 Stimulus:  32 documents (around 200-250 words each) containing movie plot synopses from the [MovieQA dataset](http://movieqa.cs.toronto.edu/home/)  
-Subjects: 23 English native speakers  
+Participants: 23 English native speakers  
 Data: https://perceptualui.org/research/datasets/MQA-RC/    
 Reference: [Sood et al. (2020)](https://arxiv.org/pdf/2010.06396.pdf)
 
@@ -129,14 +137,14 @@ Simultaneous eye tracking and [EEG recordings](https://github.com/norahollenstei
 
 #### ZuCo 1
 Stimulus: Sentences from Wikipedia and the Stanford Sentiment Treebank, normal reading and annotation  
-Subjects: 12  
+Participants: 12  
 Provided features:  number of fixations, first fixation duration, single fixation duration, go-past time, total reading time, gaze duration, pupil size  
 Data: https://osf.io/q3zws/  
 Reference: [Hollenstein et al. (2018)](https://www.nature.com/articles/sdata2018291)
 
 #### ZuCo 2
 Stimulus: 700 sentences from Wikipedia, normal reading and annotation  
-Subjects: 18
+Participants: 18
 Provided features:  number of fixations, first fixation duration, single fixation duration, go-past time, total reading time, gaze duration, pupil size  
 Data: https://osf.io/2urht/.  
 Reference: [Hollenstein et al. (2020)](https://www.aclweb.org/anthology/2020.lrec-1.18/)
@@ -145,7 +153,7 @@ Reference: [Hollenstein et al. (2020)](https://www.aclweb.org/anthology/2020.lre
 
 Also includes a [Dutch part](https://github.com/norahollenstein/cognitiveNLP-dataCollection/tree/master/eye-tracking/dutch#geco).  
 Stimulus: novel by Agatha Christie  
-Subjects: 19 bilingual, 14 monolingual readers  
+Participants: 19 bilingual, 14 monolingual readers  
 Provided features: first fixation duration, single fixation duration, go-past time, total reading time, gaze duration   
 Data: http://expsy.ugent.be/downloads/geco/   
 Reference: [Cop et al. (2017)](https://link.springer.com/article/10.3758/s13428-016-0734-0)
@@ -153,7 +161,7 @@ Reference: [Cop et al. (2017)](https://link.springer.com/article/10.3758/s13428-
 ### Passage reading
 
 Stimulus: 40 passages of text  
-Subjects: 48  
+Participants: 48  
 Data: https://osf.io/4qtnf/  
 Reference: [Parker et al. (2017)](https://www.tandfonline.com/doi/full/10.1080/20445911.2017.1340303)
 
@@ -161,14 +169,14 @@ Reference: [Parker et al. (2017)](https://www.tandfonline.com/doi/full/10.1080/2
 ### Provo Corpus
 
 Stimulus: online news articles, popular science magazines, and public-domain works of fiction  
-Subjects: 84  
+Participants: 84  
 Data: https://osf.io/sjefs/  
 Reference: [Luke & Christianson (2016)](https://link.springer.com/content/pdf/10.3758/s13428-017-0908-4.pdf)
 
 ### ASD Data
 
 Stimulus: 27 individual texts from various domains (4,658 words in total)  
-Subjects: 14-20  (contains data of subjects with and without autism)  
+Participants: 14-20  (contains data of subjects with and without autism)  
 Data: https://github.com/anomymous1/ASD-Data/  
 Provided features: Time to 1st View (sec), Time Viewed (sec), Time Viewed (%), Fixations (#), Revisits (#). Texts also include readability scores and comprehension questions.  
 Reference: [Yaneva (2016)](https://core.ac.uk/download/pdf/77612845.pdf)
@@ -181,31 +189,31 @@ Data: http://www.cfilt.iitb.ac.in/cognitive-nlp/
 #### Scanpath
 
 Stimulus: sentences from Wikipedia and Simple Wikipedia  
-Subjects: 16  
+Participants: 16  
 Reference: [Mishra et al. (2017)](http://www.cfilt.iitb.ac.in/cognitive-nlp/papers/aaai17-scanpath-complexity.pdf)
 
 #### Sarcasm
 
 Stimulus: Twitter or Amazon movie reviews  
-Subjects: 7  
+Participants: 7  
 Reference: [Mishra et al. (2016)](http://www.cfilt.iitb.ac.in/cognitive-nlp/papers/aaai16-sarcasm_understandability.pdf)
 
 #### Coreference
 
 Stimulus: MUC-6 dataset  
-Subjects: 14  
+Participants: 14  
 Reference: [Cheri et al. (2016)](http://www.cfilt.iitb.ac.in/cognitive-nlp/papers/cogacll16-coref.pdf)
 
 #### Sentiment
 
 Stimulus: movie reviews from a movie corpus and from Twitter  
-Subjects: 5  
+Participants: 5  
 Reference: [Joshi et al. (2014)](http://www.cfilt.iitb.ac.in/cognitive-nlp/papers/acl14-sac.pdf)
 
 ### UCL Corpus
 
 Stimulus: 205 sentences  
-Subjects: 43  
+Participants: 43  
 Data: https://link.springer.com/article/10.3758/s13428-012-0313-y#SupplementaryMaterial  
 Reference: [Frank et al. (2013)](https://link.springer.com/article/10.3758/s13428-012-0313-y)
 
@@ -214,7 +222,7 @@ This dataset also includes [self-paced reading times](https://github.com/norahol
 ### Dundee Corpus
 
 Stimulus: newspaper articles  
-Subjects: 10  
+Participants: 10  
 Data: can be provided by Alan Kennedy upon request.  
 Reference: Kennedy et al. (2003)
 
@@ -225,7 +233,7 @@ Also includes a [French](https://github.com/norahollenstein/cognitiveNLP-dataCol
 ### Dundee Corpus
 
 Stimulus: newspaper articles  
-Subjects: 10  
+Participants: 10  
 Data: can be provided by Alan Kennedy upon request.  
 Reference: Kennedy et al. (2003)  
 
@@ -235,13 +243,13 @@ Also includes an [English](https://github.com/norahollenstein/cognitiveNLP-dataC
 
 ### Postdam Textbook Corpus
 Stimulus: Scientific texts read by experts and non-experts  
-Subjects: 75  
+Participants: 75  
 Data: https://osf.io/dn5hp/  
 Reference: [Jäger et al. (2021)](https://osf.io/dn5hp/)
 
 ### Multimodal Duolingo Bio-Signal Dataset
 Stimulus: German language lessons using the web-based Duolingo  
-Subjects: 22 participants (either native English speakers or fluent in English)  
+Participants: 22 participants (either native English speakers or fluent in English)  
 Data: https://figshare.com/s/688e387fbfdc000f4e90  
 Reference: [Notaro et al. (2018)](https://www.sciencedirect.com/science/article/pii/S2352340918314379)
 
@@ -250,7 +258,7 @@ This dataset also contains [EEG](https://github.com/norahollenstein/cognitiveNLP
 ### Postdam Sentence Corpus
 
 Stimulus: 144 sentences  
-Subjects: 33  
+Participants: 33  
 Provided features: predictability estimates   
 Data:  http://read.psych.uni-potsdam.de/  
 Reference: [Kliegl et al. (2004)](https://www.tandfonline.com/doi/pdf/10.1080/09541440340000213?casa_token=oUSv0E0eHQwAAAAA:FrfgdDkvX4oLOoKsTJzt5rp9Ie-uzZozwG6b5sD1j8pUqtwmCfYCoSZTWxOZFBLWgX9b7BEOF4uMEA)
@@ -261,7 +269,7 @@ Reference: [Kliegl et al. (2004)](https://www.tandfonline.com/doi/pdf/10.1080/09
 ### Postdam-Allahabad Hindi Eyetracking Corpus
 
 Stimulus:  153 sentences from the Hindi-Urdu treebank
-Subjects: 30  
+Participants: 30  
 Provided features: lexical features, first fixation duration, total fixation time, first-pass reading time, regression path duration, etc.   
 Data: https://osf.io/dh54b/  
 Reference: [Husain et al. (2015)](https://bop.unibe.ch/JEMR/article/view/2400)
@@ -271,7 +279,7 @@ Reference: [Husain et al. (2015)](https://bop.unibe.ch/JEMR/article/view/2400)
 ### Dependency Resolution Dataset
 
 Stimulus: 136 sentences  
-Subjects: 40  
+Participants: 40  
 Provided features: FFD, FFP, SFD, FPRT, RBRT, TFT, RPD, CRPD, RRT, RRTP, RRTR, RBRC, TRC, LPRT  
 Data: http://www.ling.uni-potsdam.de/~vasishth/code/SafaviEtAl2016DataCode.zip  
 Reference: [Safavi et al. (2016)](https://www.frontiersin.org/articles/10.3389/fpsyg.2016.00403/full)
@@ -283,7 +291,7 @@ Also contains [self-paced reading times](https://github.com/norahollenstein/cogn
 ### RastrOS
 
 Stimulus: 50 short paragraphs of various genres  
-Subjects: 37  
+Participants: 37  
 Data: https://osf.io/9jxg3/  
 Reference: [Leal et al. (forthcoming)](http://www.nilc.icmc.usp.br/nilc/index.php/rastros)
 
@@ -292,7 +300,7 @@ Reference: [Leal et al. (forthcoming)](http://www.nilc.icmc.usp.br/nilc/index.ph
 ### Russian Sentence Corpus 
 
 Stimulus: 144 sentences  
-Subjects: 96   
+Participants: 96   
 Data: https://osf.io/x5q2r/  
 Reference: [Laurinavichyute et al. (2018)](https://dspace.spbu.ru/bitstream/11701/8565/1/2017_CogSci_LauraAlex_als_RSC.pdf)
 
@@ -301,7 +309,7 @@ Reference: [Laurinavichyute et al. (2018)](https://dspace.spbu.ru/bitstream/1170
 ### Nicenboim et al. (2015)
 
 Stimulus: 264 sentences including various syntactic phenomena  
-Subjects: 76  
+Participants: 76  
 Data: https://github.com/bnicenboim/papers/tree/master/NicenboimEtAl2015.%20Working%20memory%20differences%20in%20long-distance%20dependency%20resolution  
 Reference: [Nicenboim et al. (2015)](https://doi.org/10.3389/fpsyg.2015.00312)
 
@@ -331,13 +339,13 @@ Reference: [Acartürk et al. (2023)](https://link.springer.com/article/10.3758/s
 ### MECO L1
 
 Stimulus: 12 short texts about general domain topics, native speakers reading in their own language  
-Subjects: 580 readers of 13 languages (Dutch, English, Estonian, Finnish, German, Greek, Hebrew, Italian, Korean, Norwegian, Russian, Spanish, and Turkish)  
+Participants: 580 readers of 13 languages (Dutch, English, Estonian, Finnish, German, Greek, Hebrew, Italian, Korean, Norwegian, Russian, Spanish, and Turkish)  
 Data: https://osf.io/3527a/  
 Reference: [Siegelman et al. (2022)](https://link.springer.com/article/10.3758%2Fs13428-021-01772-6)
 
 ### MECO L2
 
 Stimulus: 12 short texts about general domain topics, L2 speakers reading in English  
-Subjects: 543 readers of 12 languages (Dutch, English, Estonian, Finnish, German, Greek, Hebrew, Italian, Norwegian, Russian, Spanish, and Turkish)  
+Participants: 543 readers of 12 languages (Dutch, English, Estonian, Finnish, German, Greek, Hebrew, Italian, Norwegian, Russian, Spanish, and Turkish)  
 Data: https://osf.io/q9h43/
 Reference: [Kuperman et al. (2022)](https://doi.org/10.1017/S0272263121000954)
