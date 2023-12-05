@@ -15,6 +15,7 @@ This collection contains corpora in the following languages:
 - [Russian](#russian)
 - [Spanish](#spanish)
 - [Swedish](#swedish)
+- [Turkish](#turkish)
 - [Multilingual](#multilingual)
 
 
@@ -311,9 +312,19 @@ This study also contains a [self-paced reading experiment](https://github.com/no
 ### HEN: Processing of gender-neutral pronouns
 
 Stimulus: 48 sentence pairs where the first sentence included a noun referring to a person (e.g., sister, hairdresser, person) and the second included a pronoun referring to the noun.  
-Subjects: 120 participants  
+Participants: 120 participants  
 Data: https://figshare.com/articles/dataset/Open_data_Are_new_gender-neutral_pronouns_difficult_to_process_in_reading_The_case_of_hen_in_Swedish/13143158/1  
 Reference: [Vergoossen et al. (2020)](https://internal-journal.frontiersin.org/articles/10.3389/fpsyg.2020.574356/full)
+
+## Turkish
+
+### TURead
+
+Stimulus: 192 short texts, each composed of 1-3 sentences  
+Participants: 215  
+Provided features: total fixation duration, gaze duration, first fixation duration & more  
+Data: https://osf.io/w53cz/  
+Reference: [Acartürk et al. (2023)](https://link.springer.com/article/10.3758/s13428-023-02120-6)
 
 ## Multilingual
 
