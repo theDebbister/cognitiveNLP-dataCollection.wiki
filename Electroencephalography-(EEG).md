@@ -4,10 +4,20 @@ EEG is the physiological method of choice to record the electrical activity gene
 
 This list contains data sources in the following languages:
 
+- [Dutch](#dutch)
 - [English](#english)
 - [German](#german)
 
 ---
+## Dutch
+
+### RaCCooNS (Radboud Coregistration Corpus of Narrative Sentences)  
+Also has an [eye-tracking]() data.  
+Stimulus: 200 Dutch sentences from the SONAR-500 Dutch corpus (book section)  
+Participants: 34  
+Provided features: raw EEG after merger with eye-tracking data, and the preprocessed EEG data both before and after ICA-based ocular artifact correction  
+Data: https://data.ru.nl/collections/ru/cls/eeg_et_sentence_reading_dsc_556?0   
+Reference: [Frank & Aumeistere (2023)](https://link.springer.com/article/10.1007/s10579-023-09684-x)
 
 ## English
 
