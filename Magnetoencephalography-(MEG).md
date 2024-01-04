@@ -7,8 +7,20 @@ This list contains data sources in the following languages:
 
 - [Dutch](#dutch)
 - [English](#english)
+- [Chinese](#chinese)
 
 ---
+
+## Chinese
+
+### SMN4Lang
+
+Stimulus: 6 hours of naturalistic stories  
+Participants: 12    
+Data: https://openneuro.org/datasets/ds004078/versions/1.2.1  
+Reference: [Wang et al. (2022)](https://www.nature.com/articles/s41597-022-01708-5)
+
+This dataset also includes an [fMRI](https://github.com/norahollenstein/cognitiveNLP-dataCollection/tree/master/fmri/chinese/smn4lang) part.
 
 ## Dutch
 
