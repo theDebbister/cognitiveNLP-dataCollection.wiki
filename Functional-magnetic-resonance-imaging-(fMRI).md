@@ -12,6 +12,15 @@ This list contains datasets in the following languages:
 
 ## Chinese 
 
+### SMN4Lang
+
+Stimulus: 6 hours of naturalistic stories  
+Participants: 12    
+Data: https://openneuro.org/datasets/ds004078/versions/1.2.1  
+Reference: [Wang et al. (2022)](https://www.nature.com/articles/s41597-022-01708-5)
+
+This dataset also includes an [MEG](https://github.com/norahollenstein/cognitiveNLP-dataCollection/tree/master/meg/chinese/smn4lang) part.
+
 ### Stories
 
 Stimulus: Text - reading short stories  
