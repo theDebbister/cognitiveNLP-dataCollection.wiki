@@ -23,12 +23,19 @@ This collection contains corpora in the following languages:
 
 ## Chinese
 
+### Hong Kong Corpus of Chinese Sentence and Passage Reading (HKC)
+
+Stimulus: 300 one-line single sentences and 7 multiline passages in simplified Chinese  
+Participants: 98 native speakers  
+Data:  https://osf.io/7uq3j/  
+Reference: [Wu & Kit (2023)](https://www.nature.com/articles/s41597-023-02813-9)
+
 ### The Database of Eye-Movement Measures on Words in Chinese Reading
 
 Stimulus: 8,551 Chinese words in full sentences  
 Participants: 1,718 students, native speakers  
 Data: https://osf.io/94wue/  
-Reference: [Zhang et al. (2022)](https://www.nature.com/articles/s41597-022-01464-6#Sec2)
+Reference: [Zhang et al. (2022)](https://www.nature.com/articles/s41597-022-01464-6)
 
 ### GECO-CN
 
