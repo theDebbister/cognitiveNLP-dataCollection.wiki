@@ -23,6 +23,13 @@ This collection contains corpora in the following languages:
 
 ## Chinese
 
+### The Database of Eye-Movement Measures on Words in Chinese Reading
+
+Stimulus: 8,551 Chinese words in full sentences  
+Participants: 1,718 students, native speakers  
+Data: https://osf.io/94wue/  
+Reference: [Zhang et al. (2022)](https://www.nature.com/articles/s41597-022-01464-6#Sec2)
+
 ### GECO-CN
 
 Stimulus: Novel "The Mysterious Affair at Styles" ("斯泰尔斯庄园奇案" in Chinese) written by Agatha Christie; contains L1 Chinese reading and L2 [English reading](https://github.com/norahollenstein/cognitiveNLP-dataCollection/wiki/Eye-tracking#geco-cn-1)  
