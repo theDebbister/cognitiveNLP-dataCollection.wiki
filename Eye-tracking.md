@@ -203,13 +203,17 @@ Data: http://www.cfilt.iitb.ac.in/cognitive-nlp/
 #### Essay Grading
 
 Stimulus: 48 essays selected from the [ASAP AEG dataset](https://lwsam.github.io/ASAP++/lrec2018.html)
+
 Participants: 8 fluent English speakers
+
 Reference: [Mathias et al. (2020)](https://aclanthology.org/2020.aacl-main.86/)
 
 #### Text Quality
 
 Stimulus: 30 from different sources, ((simple) Wikipedia, news articles)
+
 Participants: 20 fluent English speakers
+
 Reference: [Mathias et al. (2018)](https://aclanthology.org/P18-1219/)
 
 #### Scanpath
